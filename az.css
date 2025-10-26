@@ -1,0 +1,147 @@
+
+
+
+.box {
+  font-weight: bold;
+  font-size: 24px;
+}
+
+.paragraph {
+  display: flex;
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  justify-content: space-around;
+}
+
+.contact-btn {
+  background-color: gold;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.zoro {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  align-items: center;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  
+}
+
+
+.zoro-text h1 {
+  font-size: 36px;
+}
+
+.highlight {
+  color: #4a90e2;
+  text-decoration: underline;
+}
+
+.testimonial .card {
+  display: flex;
+  align-items: center;
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 10px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card img {
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.hero-image img {
+  max-width: 300px;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 40px;
+  background: #f8f8f8;
+  border-radius: 20px;
+  margin: 40px;
+}
+
+.feature {
+  text-align: center;
+}
+
+.trusted {
+  text-align: center;
+  padding: 40px;
+}
+
+.brands img {
+  height: 50px;
+  margin: 10px 20px;
+}
+
+.register{
+    /* margin-top: 200px; */
+    padding: 210px 100px;
+    background-color: rgba(241, 246, 250, 1);
+    display: flex;
+    justify-content: space-around;
+}
+.input {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 102, 255, 0.2);
+  width: 300px;
+}
+
+.input h1 {
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.input label {
+  font-size: 18px;
+  margin-top: 15px;
+  color: #222;
+  display: block;
+}
+
+.input input {
+  width: 100%;
+  border: 1px solid grey;
+  padding: 8px 0;
+  margin-bottom: 10px;
+}
+
+.input button {
+  background: #296dff;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100px;
+  border-radius: 5px;
+  cursor: pointer;
+  float: right;
+  margin-top: 20px;
+}
+.zz1{
+  margin-top: -1700px;
+}
+.zz2{
+  margin-top: -1300px;
+  margin-left: 1100px;
+}
+form{
+  border-radius: 30px;
+}
+.input{
+
+}
